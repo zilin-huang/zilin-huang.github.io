@@ -507,7 +507,7 @@ h4:after {
       </div>
       <div class="talk-venue">January 9, 2023 | Washington, DC, US</div>
       <div class="talk-topic">
-        <strong>Topic:</strong> Roadside Unit-Enabled Cooperative Localization Framework for Autonomous Vehicles under GNSS-denied Environments
+        <strong>Topic:</strong> Roadside Units-Enabled Cooperative Localization Scheme for Autonomous Vehicles under GNSS-denied Environments: Methodology and Demonstration
       </div>
       <div class="row" style="margin-top: 8px;">
         <div class="col-md-4">
@@ -529,7 +529,7 @@ h4:after {
       <div class="talk-title">Transportation Research Board 99th Annual Meeting (TRB 2020)</div>
       <div class="talk-venue">January 2020 | Washington, DC, US</div>
       <div class="talk-topic">
-        <strong>Topic:</strong> Low-Cost WiFi-Based Detection System for Traffic Monitoring and Recognition
+        <strong>Topic:</strong> V2X-Based Traffic Monitoring System for Tracking and Classification of Non-Motorized Traffic
       </div>
     </div>
 

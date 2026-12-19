@@ -194,15 +194,14 @@ h5:hover {
   <li><span class="funding-project-title">Safe and Trustworthy Human-Centered Mobility: Leveraging Foundation Models and Digital Twins for Vulnerable Road User–Vehicle Interactions</span><span class="funding-project-meta">Funding source: USDOT through CCAT with OVCR match funding · Award total: $170,000 · Period: 01/01/2026–12/31/2026 · Role: Project Core Member</span></li>
   <li><span class="funding-project-title">Towards Safe and Efficient Autonomous Driving: A Synergistic Approach with Human Expertise and Multimodal Large Language Models</span><span class="funding-project-meta">Funding source: USDOT through CCAT with OVCR match funding · Award total: $170,000 · Period: 01/01/2026–12/31/2026 · Role: Project Core Member</span></li>
   <li><span class="funding-project-title">Using Connected Intelligent Transportation to Enhance Vulnerable Road User Safety: Phase II Real-World Testing and Deployment</span><span class="funding-project-meta">Funding source: USDOT through CCAT with OVCR match funding · Award total: $250,000 · Period: 01/01/2025–12/31/2026 · Role: Project Core Member</span></li>
-  <li><span class="funding-project-title">Tribal &amp; Rural Autonomous Vehicles for Efficiency, Livability and Safety (TRAVELS)</span><span class="funding-project-meta">Funding source: U.S. Department of Transportation (USDOT) · Award total: $30,000,000 · Period: 03/01/2026–02/28/2032 · Role: Research Contributor</span></li>
 </ul>
 
 <h5 class="funding-subheading">Previously Led Projects</h5>
 <ul class="funding-list">
   <li><span class="funding-project-title">Design of a City Traffic State Monitoring System Based on RSSI Communication Signals</span><span class="funding-project-meta">Funding source: Special Fund for Science and Technology Innovation Strategy of Guangdong Province (Key Project) · Award total: ¥60,000 · Period: 04/2019–12/2021 · Role: Project Principal · Project No. pdjh2020a0030</span></li>
-  <li><span class="funding-project-title">Traffic Status Perception and Monitoring Technology Based on WiFi Scanner Data</span><span class="funding-project-meta">Funding source: South China University of Technology Postgraduate Professional Competition Program (Key Project) · Award total: ¥20,000 · Period: 12/2019–12/2020 · Role: Project Principal · Project No. j2tw201904005</span></li>
-  <li><span class="funding-project-title">Urban Traffic Flow Network Sensing System Based on Dedicated Short-Range Communications (DSRC)</span><span class="funding-project-meta">Funding source: South China University of Technology Postgraduate Professional Competition Program · Award total: ¥5,000 · Period: 12/2018–12/2019 · Role: Project Principal · Project No. j2tw202004010</span></li>
-  <li><span class="funding-project-title">A Digital Twin-Based Approach for the Design and Multi-Objective Optimization of a Hollow Glass Production Line</span><span class="funding-project-meta">Funding source: Special Fund for Science and Technology Innovation Cultivation of Guangdong University Students · Award total: ¥20,000 · Period: 12/2016–12/2017 · Role: Project Principal · Project No. phjh2017b0161</span></li>
+  <li><span class="funding-project-title">Traffic Status Perception and Monitoring Technology Based on WiFi Scanner Data</span><span class="funding-project-meta">Funding source: South China University of Technology Postgraduate Professional Competition Program (Key Project) · Award total: ¥20,000 · Period: 12/2018–12/2019 · Role: Project Principal · Project No. j2tw201904005</span></li>
+  <li><span class="funding-project-title">Urban Traffic Flow Network Sensing System Based on Dedicated Short-Range Communications (DSRC)</span><span class="funding-project-meta">Funding source: South China University of Technology Postgraduate Professional Competition Program · Award total: ¥5,000 · Period: 12/2019–12/2020 · Role: Project Principal · Project No. j2tw202004010</span></li>
+  <li><span class="funding-project-title">A Digital Twin-Based Approach for the Design and Multi-Objective Optimization of a Hollow Glass Production Line</span><span class="funding-project-meta">Funding source: Special Fund for Science and Technology Innovation Cultivation of Guangdong University Students · Award total: ¥20,000 + ¥10,000 · Period: 12/2016–12/2017 · Role: Project Principal · Project No. pdjh2017b0161 &amp; pdjh2017b0169</span></li>
 </ul>
 
 <h5 class="funding-subheading">Previously Participated Projects</h5>
@@ -211,9 +210,10 @@ h5:hover {
   <li><span class="funding-project-title">EdgeTwin: An Edge AI-Enabled Digital Twin Framework for Intelligent Traffic Infrastructure Management and Safety</span><span class="funding-project-meta">Funding source: NVIDIA · Award total: $19,998 in hardware and unrestricted gift support · Period: 07/01/2025–06/30/2026 · Role: Project Core Member</span></li>
   <li><span class="funding-project-title">Promoting CAV Deployment by Enhancing the Perception Phase of Autonomous Driving Using Explainable AI</span><span class="funding-project-meta">Funding source: U.S. Department of Transportation through CCAT · Award total: $120,000 · Period: 04/01/2022–03/31/2023 · Role: Project Core Member</span></li>
   <li><span class="funding-project-title">Leveraging Control Theory to Facilitate UAV Application for CAV Deployment</span><span class="funding-project-meta">Funding source: U.S. Department of Transportation through CCAT · Award total: $100,000 · Period: 04/01/2022–03/31/2023 · Role: Project Core Member</span></li>
-  <li><span class="funding-project-title">Long-Distance Bus Corridor Signal Priority and Speed Guidance Coordinated Ecological Control</span><span class="funding-project-meta">Funding source: National Natural Science Foundation of China (Youth Program) · Award total: ¥240,000 · Period: 01/2020–12/2022 · Role: Project Core Member · Project No. F030205</span></li>
+  <li><span class="funding-project-title">Long-Distance Bus Corridor Signal Priority and Speed Guidance Coordinated Ecological Control</span><span class="funding-project-meta">Funding source: National Natural Science Foundation of China (Youth Program) · Award total: ¥240,000 · Period: 01/2020–12/2022 · Role: Project Core Member · Project No. 61903145</span></li>
   <li><span class="funding-project-title">Research on Key Technologies for Multi-Source Data Fusion and Hidden-Danger Perception Systems</span><span class="funding-project-meta">Funding source: National Key R&amp;D Program of China, “Comprehensive Transportation and Intelligent Transportation” Key Special Project · Award total: ¥264,700 · Period: 01/2019–12/2021 · Role: Project Core Member · Project No. 2018YFB1601601</span></li>
   <li><span class="funding-project-title">Research and Development of Intelligent Patrol Robot Technology and Equipment for Unattended Substations in Hazardous Environments</span><span class="funding-project-meta">Funding source: Guangzhou Science and Technology Innovation Project, Key Technologies R&amp;D Program · Award total: ¥1,000,000 · Period: 04/2018–03/2020 · Role: Project Core Member · Project No. 201803030045</span></li>
+  <li><span class="funding-project-title">A New Operating Model for a Mobile-Internet-Based UAV Android Ground Station</span><span class="funding-project-meta">Funding source: National Undergraduate Training Program for Innovation and Entrepreneurship · Award total: ¥20,000 · Period: 2016–2017 · Role: Project Core Member · Project No. 201611845042</span></li>
 </ul>
 
 <h4>Entrepreneurship &amp; Technology Transfer</h4>
@@ -232,13 +232,13 @@ Prior to my Ph.D. studies, I co-founded two technology companies in China. Throu
   <div class="col-md-4 mt-3">
     <img class="img-fluid rounded z-depth-1" src="../assets/personal/entrepreneurship/2021-qinglan-3.jpg" srcset="../assets/personal/entrepreneurship/2021-qinglan-3-thumb-900.webp 900w, ../assets/personal/entrepreneurship/2021-qinglan-3-thumb-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 33vw" style="width: 100%; height: 220px; object-fit: cover;" loading="lazy">
     <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
-      Qinglan Project (2021)
+      Qinglan Entrepreneurship Competition (2021)
     </p>
   </div>
   <div class="col-md-4 mt-3">
     <img class="img-fluid rounded z-depth-1" src="../assets/personal/entrepreneurship/2021-qinglan-4.jpg" srcset="../assets/personal/entrepreneurship/2021-qinglan-4-thumb-900.webp 900w, ../assets/personal/entrepreneurship/2021-qinglan-4-thumb-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 33vw" style="width: 100%; height: 220px; object-fit: cover;" loading="lazy">
     <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
-      Qinglan Project (2021)
+      Qinglan Entrepreneurship Competition (2021)
     </p>
   </div>
   <div class="col-md-4 mt-3">
@@ -325,8 +325,6 @@ Chao He, Zhanqin Yu, Zequan Hong, Chengzhao Zhang, Ziping Chen, and <strong>Zili
 <li>Tunnel vehicle accident detection and early warning device based on RSSI. <a href="../assets/patents/patent_CN202120982224.2.pdf" target="_blank">PDF</a><br>
 Bin Rao, Zhihong Ye, Yongjie Lin, Haochuan Zhong, Yuqing Zhan, Jiajun Wu, Yuzhuang Pian, and <strong>Zilin Huang</strong>. <em>Utility model patent · Application No. CN202120982224.2</em>.</li>
 
-<li>RSSI-based smart-city pedestrian traffic collection device.<br>
-Chao He, Han Wang, Guoqing Wu, Yuzhuang Pian, <strong>Zilin Huang</strong>, and Jianhong Chen. <em>Utility model application · Application No. CN202021782535.6</em>.</li>
 </ul>
 </div>
 
@@ -347,6 +345,9 @@ Chao He, Han Wang, Guoqing Wu, Yuzhuang Pian, <strong>Zilin Huang</strong>, and 
 
 <li>A kind of traffic trip mode identification method based on wireless signal. <a href="../assets/patents/patent_CN201910581470.4.pdf" target="_blank">PDF</a><br>
 Yongjie Lin, <strong>Zilin Huang</strong>. <em>Invention patent application · Application No. CN201910581470.4</em>.</li>
+
+<li>RSSI-based smart-city pedestrian traffic collection device.<br>
+Chao He, Han Wang, Guoqing Wu, Yuzhuang Pian, <strong>Zilin Huang</strong>, and Jianhong Chen. <em>Utility model application · Application No. CN202021782535.6</em>.</li>
 </ul>
 </div>
 
@@ -354,7 +355,7 @@ Yongjie Lin, <strong>Zilin Huang</strong>. <em>Invention patent application · A
 <h5>Software Copyrights</h5>
 <ul class="artistic-list">
 <li>The Simulation System of Rapid Customization Design Platform for Hollow Glass Automatic Production Line V1.0<br>
-Kuanyuan Li, <strong>Zilin Huang</strong>, Luofang, and Chuang Zhou. <em>Computer Software Copyright, 2017SR099863; Legal Status: Authorization</em>.</li>
+Kuanyuan Li, <strong>Zilin Huang</strong>, Luo Fang, and Chuang Zhou. <em>Computer Software Copyright, 2017SR099863; Legal Status: Authorization</em>.</li>
 
 <li>Intelligent Workshop Rapid Customization Design Platform System V1.0<br>
 Xiaoping Li, Luo Fang, <strong>Zilin Huang</strong>, and Chuang Zhou. <em>Computer Software Copyright, 2017SR302066; Legal Status: Authorization</em>.</li>

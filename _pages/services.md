@@ -249,8 +249,8 @@ h5:hover {
 <div class="services-container">
   <h5 style="text-align: left;">Organization &amp; Session Leadership</h5>
   <ul class="services-list community-services" style="margin-bottom: 5px;">
-    <li class="conference-item">Workshop Organizer, 3rd Workshop on Multi-Agent Embodied Intelligent Systems Meet Generative-AI Era: Opportunities, Challenges and Futures (MEIS @ CVPR 2026), Denver, CO, US, Jun 4 2026 <a href="https://coop-intelligence.github.io/" target="_blank" rel="noopener noreferrer">[Website]</a></li>
-    <li class="conference-item">Committee Chair, 5th Annual Conference on Next-Generation Transport Systems (NGTS 2026), West Lafayette, IN, US, May 22 2026 <a href="https://nextranspurdue.wixsite.com/ngts5/copy-of-organizing-committee" target="_blank" rel="noopener noreferrer">[Website]</a></li>
+    <li class="conference-item">Workshop Co-Organizer, 3rd Workshop on Multi-Agent Embodied Intelligent Systems Meet Generative-AI Era: Opportunities, Challenges and Futures (MEIS @ CVPR 2026), Denver, CO, US, Jun 4 2026 <a href="https://coop-intelligence.github.io/" target="_blank" rel="noopener noreferrer">[Website]</a></li>
+    <li class="conference-item">Co-Organizer, 5th Annual Conference on Next-Generation Transport Systems (NGTS 2026), West Lafayette, IN, US, May 22 2026 <a href="https://nextranspurdue.wixsite.com/ngts5/copy-of-organizing-committee" target="_blank" rel="noopener noreferrer">[Website]</a></li>
   </ul>
   <div class="row conference-gallery" style="margin-top: 5px;">
     <div class="col-md-4">
@@ -267,7 +267,7 @@ h5:hover {
     </div>
   </div>
   <ul class="services-list community-services" style="margin-bottom: 5px;">
-    <li class="conference-item">Workshop Organizer, Modified Asphalt Research Center (MARC) Future Research Focus Workshop, Madison, WI, US, Feb 21 2024 <a href="{{ '/assets/services/MARC/2024_MARC_1.jpg' | relative_url }}" target="_blank">[Flyer]</a></li>
+    <li class="conference-item">Workshop Co-Organizer, Modified Asphalt Research Center (MARC) Future Research Focus Workshop, Madison, WI, US, Feb 21 2024 <a href="{{ '/assets/services/MARC/2024_MARC_1.jpg' | relative_url }}" target="_blank">[Flyer]</a></li>
   </ul>
   <div class="row conference-gallery" style="margin-top: 5px;">
     <div class="col-md-4">
@@ -309,31 +309,5 @@ h5:hover {
     <li>IEEE Student Member</li>
     <li>ASCE Student Member</li>
     <li>COTA Student Member</li>
-  </ul>
-</div>
-
-<h4 style="text-align: left;">Leadership &amp; Outreach</h4>
-
-<div class="services-container">
-  <h5 style="text-align: left;">Student Leadership</h5>
-  <ul class="services-list community-services">
-    <li>Member, Graduate Student Union <span class="service-date">(Oct 2018–Oct 2019)</span></li>
-    <li>Member, Student Leader Advocacy Team of Guangdong Province <span class="service-date">(Oct 2017–Oct 2018)</span></li>
-    <li>Deputy Secretary, Student Government <span class="service-date">(Dec 2016–May 2018)</span><br><span style="color: var(--global-text-color-light); font-size: 0.9em;">Assisted with community-service activities and academic competitions.</span></li>
-    <li>Member, Student Union of Guangdong Province <span class="service-date">(Apr 2016–May 2018)</span></li>
-    <li>Tutor Assistant, School of Mechanical and Electrical Engineering <span class="service-date">(Sep 2015–Sep 2016)</span></li>
-    <li>Freshman Class Assistant, School of Mechanical and Electrical Engineering <span class="service-date">(Sep 2015–Sep 2016)</span></li>
-    <li>Class Leader, School of Mechanical and Electrical Engineering <span class="service-date">(Sep 2014–Sep 2015)</span></li>
-  </ul>
-</div>
-
-<div class="services-container">
-  <h5 style="text-align: left;">Outreach &amp; Volunteering</h5>
-  <ul class="services-list community-services">
-    <li>Invited Guest Speaker, Youth Science Camp for Chinese Universities <span class="service-date">(Jul 2018)</span></li>
-    <li>Founder, Transformation Program <span class="service-date">(Apr 2018)</span></li>
-    <li>Outstanding Community Worker, Summer Rural Social Practice Program, Guangdong Province <span class="service-date">(Sep 2017)</span></li>
-    <li>Volunteer, Guangzhou Export Commodities Fair <span class="service-date">(Nov 2016)</span></li>
-    <li>Outstanding Community Worker, Summer Rural Social Practice Program, China <span class="service-date">(Sep 2016)</span></li>
   </ul>
 </div>

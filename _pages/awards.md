@@ -206,7 +206,7 @@ h4 + .award-category {
 
 <div class="honors-container">
   <ul class="awards-list">
-    <li>"Qinglan Plan" Competition Award, PI, Guangzhou, Aug 2021 (¥50,000) <a href="{{ 'https://www.panyu.gov.cn/tgl/qkgsxj/content/post_6903583.html' | relative_url }}" target="_blank">[News Links]</a><br>
+    <li>Qinglan Entrepreneurship Competition Award, PI, Guangzhou, Aug 2021 (¥50,000) <a href="{{ 'https://www.panyu.gov.cn/tgl/qkgsxj/content/post_6903583.html' | relative_url }}" target="_blank">[News Links]</a><br>
     <span class="award-description">Awarded to students with high potential for commercial translation of their research.</span></li>
     <li>Special Funds Project for Science and Technology Innovation Strategy Award, PI, Guangdong Province, Dec 2020 (¥60,000) <a href="{{ 'https://www.gdcyl.org/xxb/ShowArticle.asp?ArticleID=241940' | relative_url }}" target="_blank">[News Links]</a><br>
     <span class="award-description">Awarded to students with very strong research potential (Key project, No. pdjh2020a0030).</span></li>
@@ -220,7 +220,7 @@ h4 + .award-category {
     <li>Graduate Student Academic Competition Award, PI, South China University of Technology, Dec 2018 (¥5,000)<br>
     <span class="award-description">Awarded to students with strong research potential (No. j2tw202004010).</span></li>
     <li>Special Funds Project for Science and Technology Innovation Strategy Award, PI, Guangdong Province, Dec 2017 (¥20,000 + ¥10,000)<br>
-    <span class="award-description">Awarded to students with strong research potential (No. phjh2017b0161 & No. phjh2017b0169).</span></li>
+    <span class="award-description">Awarded to students with strong research potential (No. pdjh2017b0161 & No. pdjh2017b0169).</span></li>
   </ul>
 </div>
 
@@ -234,12 +234,6 @@ h4 + .award-category {
     <span class="award-description">Selected for the 2018 Admission Guide of Guangdong University of Technology.</span></li>
     <li>Top 10 Outstanding Undergraduate Students, 2017 (≈ 10/40,000) <a href="{{ '/assets/honors/2017-top-10-outstanding-undergraduate-students.jpg' | relative_url }}" target="_blank">[Certificate]</a><br>
     <span class="award-description">The highest undergraduate honor, awarded to the top 10 students with outstanding research potential and prospects.</span></li>
-    <li>Top 10 Student Leader in Student Government, Oct 2017 (≈ 10/40,000)</li>
-    <li>Outstanding Leader in Student Government, Guangdong Province, China, May 2017 (≈ 5/40,000)<br>
-    <span class="award-description">Awarded to the student with excellent work in student government of Guangdong Province.</span></li>  
-    <li>Outstanding Individual in the “Summer Rural Social Practice Program”, Guangdong Province, Dec 2016 (≈ 6/40,000)<br>
-    <span class="award-description">Awarded to the student with excellent work in “Summer Rural Social Practice Program” of Guangdong Province.</span></li>  
-    <li>Top 10 Student Volunteers for Social Work, Oct 2016 (≈ 10/40,000)</li>
     <li>Top 10 Outstanding Graduates of School of Mechanical Engineering, Jul 2018 (≈ 10/780)</li>
   </ul>
 </div>
@@ -255,8 +249,6 @@ h4 + .award-category {
     <li>2nd Prize Scholarship for Excellent Graduate Student, South China University of Technology, 2018-2021 (¥10,000 × 3)<br>
     <span class="award-description">Awarded for 3 consecutive years in 2018-2021 (3 times).</span></li>
     <li>Science and Innovation Scholarships for Outstanding Undergraduate Students, Oct 2017 (Top 1%)</li>
-    <li>Outstanding Volunteers Scholarship for Social Work, Oct 2017 (Top 1%)</li>
-    <li>Outstanding Student Leadership Scholarship, Oct 2017 (Top 1%)</li>
     <li>1st Prize Scholarship for Excellent Undergraduate Student, 2015-2017 (Top 2%, ¥2,500 × 3)<br>
     <span class="award-description">Awarded for 3 consecutive years in 2015-2017 (3 times).</span></li>
   </ul>
@@ -266,10 +258,16 @@ h4 + .award-category {
 
 <div class="honors-container">
   <ul class="awards-list">
+    <li>The 2020 China "Internet + Transportation" Innovation and Entrepreneurship Competition, China, Dec 2020<br>
+    <span class="award-description">National 1st Prize.</span></li>
+    <li>The 2019 China "Internet + Transportation" Innovation and Entrepreneurship Competition, China, 2019<br>
+    <span class="award-description">National 3rd Prize.</span></li>
+    <li>The 2018 China "Internet + Transportation" Innovation and Entrepreneurship Competition, China, Dec 2018<br>
+    <span class="award-description">National 3rd Prize.</span></li>
     <li>The 15th China Graduate Student Mathematical Modeling Competition, China, Dec 2018 <a href="{{ '/assets/honors/2018-mathematical-modeling-competition.pdf' | relative_url }}" target="_blank">[Certificate]</a><br>
     <span class="award-description">National 1st Prize (Top 1.5%).</span><br>
     <span class="award-description">The competition selected 184 1st prizes from 12,207 projects in China.</span></li>
-    <li>The 2018 China College Student' Entrepreneurship Competition, China, Nov 2018 <a href="{{ '/assets/honors/2018-student-entrepreneurship-competition.jpg' | relative_url }}" target="_blank">[Certificate]</a><br>
+    <li>The 2018 China College Students' Entrepreneurship Competition, China, Nov 2018 <a href="{{ '/assets/honors/2018-student-entrepreneurship-competition.jpg' | relative_url }}" target="_blank">[Certificate]</a><br>
     <span class="award-description">National 1st Prize (Top 0.08%).</span><br>
     <span class="award-description">The competition selected 124 1st prizes from more than 150,000 projects in China.</span></li>
     <li>The 15th "Challenge Cup" China College Student Academic Science and Technology Works Competition, China, Nov 2017 <a href="{{ '/assets/honors/2017-challenge-cup-competition.jpg' | relative_url }}" target="_blank">[Certificate]</a><br>
@@ -278,7 +276,7 @@ h4 + .award-category {
     <li>The 2nd China International College Students' "Internet+" Innovation and Entrepreneurship Competition, China, Oct 2016 <a href="{{ '/assets/honors/2016-internet-entrepreneurship-competition.pdf' | relative_url }}" target="_blank">[Certificate]</a><br>
     <span class="award-description">National 2nd Prize (Top 0.03%).</span><br>
     <span class="award-description">The competition selected 115 2nd prizes from more than 110,000 projects in China.</span></li>
-    <li>The 2016 China College Student' Entrepreneurship Competition, China, Nov 2016 <a href="{{ '/assets/honors/2016-student-entrepreneurship-competition.pdf' | relative_url }}" target="_blank">[Certificate]</a><br>
+    <li>The 2016 China College Students' Entrepreneurship Competition, China, Nov 2016 <a href="{{ '/assets/honors/2016-student-entrepreneurship-competition.pdf' | relative_url }}" target="_blank">[Certificate]</a><br>
     <span class="award-description">National 2nd Prize (Top 0.03%).</span><br>
     <span class="award-description">The competition selected 262 2nd prizes from more than 120,000 projects in China.</span></li>
   </ul>
