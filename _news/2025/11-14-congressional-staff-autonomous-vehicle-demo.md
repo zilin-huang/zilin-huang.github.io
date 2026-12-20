@@ -13,6 +13,8 @@ On November 14, 2025, we welcomed members of **Wisconsin's congressional delegat
 
 During the engineering portion of the visit, our team at [Sky-Lab](https://sky-lab-uw.github.io/), together with colleagues from the [CATS Lab](https://catslab.engr.wisc.edu/), introduced our autonomous research vehicle and its onboard sensing, computing, and control systems. We shared how connected and autonomous vehicle research can support safer, more efficient, and more accessible transportation.
 
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
+
 More about the broader campus visit is available in [UW–Madison Federal Relations' report](https://federalrelations.wisc.edu/2025/11/25/congressional-staff-see-uw-madison-research-up-close-and-the-federal-investments-powering-wisconsin-innovation/).
 
 <div class="row">

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I attended the 2023 INFORMS Annual Meeting.
+title: 🎤 I attended the 2023 INFORMS Annual Meeting.
 date: 2023-10-19 16:11:00-0700
 inline: false
 related_posts: false

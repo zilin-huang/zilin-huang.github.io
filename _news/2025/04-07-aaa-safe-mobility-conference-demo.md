@@ -1,17 +1,19 @@
 ---
 layout: post
-title: 🚐 We hosted a live autonomous vehicle demonstration at the 2025 AAA Safe Mobility Conference.
+title: 🚐 Our team gave a live autonomous vehicle demonstration at the 2025 AAA Safe Mobility Conference.
 date: 2025-04-07 17:00:00-0500
 inline: false
 related_posts: false
 image: 2025/aaa-safe-mobility-demo.webp
 image_fit: cover
-excerpt: We demonstrated our electric autonomous research van to more than 50 attendees at the 2025 AAA Safe Mobility Conference in Madison.
+excerpt: We demonstrated our electric autonomous research van at the 2025 AAA Safe Mobility Conference in Madison.
 ---
 
-On April 7, 2025, our team at [Sky-Lab](https://sky-lab-uw.github.io/), together with colleagues from the [CATS Lab](https://catslab.engr.wisc.edu/), hosted a live demonstration of our electric autonomous research van for more than 50 attendees at the **2025 AAA Safe Mobility Conference** in Madison, Wisconsin. The audience included transportation professionals from industry, academia, and public agencies.
+On April 7, 2025, our team at [Sky-Lab](https://sky-lab-uw.github.io/), together with colleagues from the [CATS Lab](https://catslab.engr.wisc.edu/), gave a live demonstration of our electric autonomous research van at the **2025 AAA Safe Mobility Conference** in Madison, Wisconsin. The audience included transportation professionals from industry, academia, and public agencies.
 
-During the demonstration, we introduced the vehicle’s integrated hardware and software systems and showcased technologies developed by our team, including autonomous driving, path following, collision avoidance, and traffic-signal recognition. Attendees also viewed the onboard sensing and computing setup and experienced the system operating in a real-world environment.
+During the demonstration, we introduced the vehicle’s integrated hardware and software systems and showed path following, collision avoidance, and traffic-signal recognition on the vehicle. Attendees also viewed the onboard sensing and computing setup and experienced the system operating in a real-world environment.
+
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
 
 See [Prof. Xiaopeng (Shaw) Li’s LinkedIn post about the demonstration](https://www.linkedin.com/posts/xiaopeng-shaw-li-5997b040_digitaltwin-workzone-cav-activity-7316458671931023361-L8AI).
 

@@ -13,6 +13,8 @@ On May 21, 2025, our team at [Sky-Lab](https://sky-lab-uw.github.io/), together 
 
 Following the workshop *CAV Technologies and Applications: A Transportation Stakeholders Resource Guide*, we gave a live demonstration of our autonomous research van. We introduced the vehicle’s integrated sensing, computing, communication, and control systems and discussed how the platform supports autonomous-driving research, data collection, and real-world testing. Participants also toured the vehicle and experienced its onboard systems.
 
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
+
 See [WisDOT’s official coverage of the Spring 2025 WAVE meeting](https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/052125-WAVE-meeting.aspx).
 
 <div class="row justify-content-center">

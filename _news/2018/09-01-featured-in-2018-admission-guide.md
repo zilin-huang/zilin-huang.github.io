@@ -6,12 +6,12 @@ inline: false
 related_posts: false
 image: 2018/outstanding-graduate-admission-guide.webp
 image_fit: contain
-excerpt: I was selected to be featured in Guangdong University of Technology’s 2018 Admission Guide.
+excerpt: I was featured in Guangdong University of Technology’s 2018 Admission Guide.
 ---
 
-On September 1, 2018, I was selected to be featured in the **2018 Admission Guide of Guangdong University of Technology**.
+On September 1, 2018, I was featured in the **2018 Admission Guide of Guangdong University of Technology**.
 
-The profile reflected on my undergraduate research, innovation and entrepreneurship activities, student leadership, and academic development at GDUT. The feature followed my recognition as an Outstanding Graduate of the university, an honor awarded to the top 1% of graduates.
+The profile reflected on my undergraduate research, innovation and entrepreneurship activities, student leadership, and academic development at GDUT. The feature followed my recognition as an Outstanding Graduate of the university.
 
 <div class="row justify-content-center">
   <div class="col-md-10 mt-3">

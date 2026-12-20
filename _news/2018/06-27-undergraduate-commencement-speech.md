@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 🎓 I spoke at my college’s undergraduate degree ceremony as an outstanding graduate.
+title: 🎓 I spoke at my college’s 2018 undergraduate degree ceremony.
 date: 2018-06-27 17:00:00+0800
 inline: false
 related_posts: false
@@ -15,9 +15,9 @@ Addressing classmates, faculty members, and families made the ceremony especiall
 
 <div class="row justify-content-center">
   <div class="col-md-8 mt-3">
-    <img class="img-fluid rounded z-depth-1" src="/assets/news_photo/news_all/2018/undergraduate-commencement/outstanding-graduate-speech.jpg" alt="Zilin Huang speaking on behalf of outstanding graduates at the 2018 undergraduate degree ceremony" style="width: 100%; display: block; margin: 0 auto;" loading="lazy">
+    <img class="img-fluid rounded z-depth-1" src="/assets/news_photo/news_all/2018/undergraduate-commencement/outstanding-graduate-speech.jpg" alt="Zilin Huang speaking at the 2018 undergraduate degree ceremony" style="width: 100%; display: block; margin: 0 auto;" loading="lazy">
     <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
-      Speaking at the 2018 undergraduate degree ceremony as an outstanding graduate.
+      Speaking at the 2018 undergraduate degree ceremony.
     </p>
   </div>
 </div>

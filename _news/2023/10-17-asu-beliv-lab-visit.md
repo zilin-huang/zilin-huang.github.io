@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I visited the BELIV Lab at Arizona State University.
+title: 📍 I visited the BELIV Lab at Arizona State University.
 date: 2023-10-17 15:00:00-0700
 inline: false
 related_posts: false

@@ -13,6 +13,8 @@ We were pleased to welcome an Irish delegation of government officials, industry
 
 Our teams introduced the delegation to UW–Madison's autonomous vehicle platforms, the sensing and computing systems that support them, and ongoing research aimed at making transportation safer, smarter, and more accessible.
 
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
+
 More details about the delegation's visit are available in [UW–Madison's official report](https://news.wisc.edu/ireland-meet-uw-madison/). 🚐
 
 <div class="row justify-content-center">

@@ -166,6 +166,28 @@
       text-decoration: none;
     }
     
+    .earlier-news {
+      margin-top: 25px;
+    }
+
+    .earlier-news > summary {
+      cursor: pointer;
+      font-size: 1.1em;
+      font-weight: 600;
+      color: var(--global-theme-color);
+      padding: 8px 0;
+    }
+
+    .earlier-news > summary:hover {
+      color: var(--global-hover-color);
+    }
+
+    .earlier-news-range {
+      font-weight: 400;
+      font-size: 0.85em;
+      color: var(--global-text-color-light);
+    }
+
     @keyframes fadeIn {
       from { opacity: 0; }
       to { opacity: 1; }
@@ -182,12 +204,21 @@
     <div class="table-responsive" {% if site.news_scrollable and news_size > 10 %}style="max-height: 10vw"{% endif %}>
         {%- assign news = site.news | reverse -%}
         {% assign current_year = null %}
+        {%- comment -%} News dated before this year is folded into a closed "Earlier news" section. {%- endcomment -%}
+        {% assign earlier_before = site.news_earlier_before | default: 2022 | plus: 0 %}
+        {% assign in_earlier = false %}
         {% for item in news %} 
             {% capture year %}{{ item.date | date: "%Y" }}{% endcapture %}
+            {% assign year_num = year | plus: 0 %}
             {% if year != current_year %}
                 {% if current_year != null %}
                 </tbody>
                 </table>
+                {% endif %}
+                {% if year_num < earlier_before and in_earlier == false %}
+                <details class="earlier-news">
+                <summary>Earlier news <span class="earlier-news-range">(before {{ earlier_before }})</span></summary>
+                {% assign in_earlier = true %}
                 {% endif %}
                 <h3 class="news-year" id="year-{{ year }}">{{ year }}</h3>
                 <table class="table table-sm table-borderless">
@@ -217,6 +248,9 @@
             </table>
             {% endif %}
         {% endfor %}
+        {% if in_earlier %}
+        </details>
+        {% endif %}
     </div><!-- End of table-responsive -->
     {%- else -%}
     <p>No news so far...</p>

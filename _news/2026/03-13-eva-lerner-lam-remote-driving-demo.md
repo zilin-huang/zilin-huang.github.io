@@ -6,12 +6,14 @@ inline: false
 related_posts: false
 image: 2026/eva-lerner-lam-remote-driving-demo.jpg
 image_fit: cover
-excerpt: We demonstrated remote-driving research to National Academy of Engineering member Eva Lerner-Lam during her visit to UW–Madison.
+excerpt: We demonstrated remote-driving research to Eva Lerner-Lam during her visit to UW–Madison.
 ---
 
 On March 13, 2026, our team at [Sky-Lab](https://sky-lab-uw.github.io/) demonstrated our remote-driving research to **Eva Lerner-Lam**, a member of the National Academy of Engineering and founder and president of Palisades Consulting Group, during her visit to UW–Madison.
 
-Eva explored how a driver can interact with a research vehicle through a steering-wheel control station and live computer interface, and experienced the remote-driving system firsthand. We also introduced the autonomous-driving simulator and discussed the technologies supporting remotely operated and autonomous vehicles.
+Ms. Lerner-Lam explored how a driver can interact with a research vehicle through a steering-wheel control station and live computer interface, and experienced the remote-driving system firsthand. We also introduced the autonomous-driving simulator and discussed the technologies supporting remotely operated and autonomous vehicles.
+
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
 
 More about the visit is available in [Prof. David Noyce’s post](https://www.linkedin.com/posts/david-noyce-174a42b9_we-were-fortunate-to-have-my-colleague-and-activity-7439064475090980864-rAab).
 

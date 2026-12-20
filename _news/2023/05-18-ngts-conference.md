@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I attended the 3rd Annual Conference on Next-Generation Transport Systems (NGTS-3).
+title: 🎤 I attended the 3rd Annual Conference on Next-Generation Transport Systems (NGTS-3).
 date: 2023-05-18 14:00:00-0400
 inline: false
 related_posts: false
@@ -9,7 +9,7 @@ image_fit: cover
 excerpt: I presented our cooperative localization research at the 3rd Annual Conference on Next-Generation Transport Systems at Purdue University.
 ---
 
-I attended the 3rd Annual Conference on Next-Generation Transport Systems, NGTS-3, held on May 18, 2023, in West Lafayette, Indiana. I presented our research, **“Roadside Unit-Enabled Cooperative Localization Framework for Autonomous Vehicles under GNSS-Denied Environments.”** The conference provided a valuable opportunity to exchange ideas with researchers and industry professionals working in transportation systems and autonomous driving.
+I attended the 3rd Annual Conference on Next-Generation Transport Systems, NGTS-3, held on May 18, 2023, in West Lafayette, Indiana. I presented our research, **“Roadside Unit-Enabled Cooperative Localization Framework for Autonomous Vehicles under GNSS-Denied Environments.”** The presentation received a Best Presentation Award. The conference provided a valuable opportunity to exchange ideas with researchers and industry professionals working in transportation systems and autonomous driving.
 
 <div class="row justify-content-center">
   <div class="col-md-6 mt-3">

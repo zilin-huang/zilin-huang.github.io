@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I attended the TRB 2023 Annual Meeting.
+title: 🖼️ I attended the TRB 2023 Annual Meeting.
 date: 2023-01-12 16:11:00-0500
 inline: false
 related_posts: false

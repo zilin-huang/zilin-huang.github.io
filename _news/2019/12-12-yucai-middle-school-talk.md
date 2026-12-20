@@ -7,6 +7,7 @@ related_posts: false
 image: 2019/yucai-middle-school-talk.webp
 image_fit: cover
 excerpt: I was delighted to be invited to Guangzhou Yucai Middle School to share my experiences with junior high school students.
+published: false
 ---
 
 On December 12, 2019, I was delighted to be invited to [Guangzhou Yucai Middle School](https://en.wikipedia.org/wiki/Guangzhou_Yucai_Middle_School) to give a talk to junior high school students. 🎤

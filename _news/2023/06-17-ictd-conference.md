@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I attended the International Conference on Transportation and Development (ICTD 2023).
+title: 🎤 I attended the International Conference on Transportation and Development (ICTD 2023).
 date: 2023-06-17 10:00:00-0500
 inline: false
 related_posts: false

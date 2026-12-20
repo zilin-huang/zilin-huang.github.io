@@ -6,17 +6,17 @@ inline: false
 related_posts: false
 image: 2025/Nvidia-gpus.webp
 image_fit: cover
-excerpt: Two of our transportation AI projects received computing and hardware support from the NVIDIA Academic Grant Program.
+excerpt: Two Sky-Lab projects led by Prof. Sikai (Sky) Chen received computing and hardware support from the NVIDIA Academic Grant Program.
 ---
 
-Two of our projects received support from the NVIDIA Academic Grant Program:
+Two Sky-Lab projects led by Prof. [Sikai (Sky) Chen](https://directory.engr.wisc.edu/cee/Faculty/Chen_Sikai/) received support from the NVIDIA Academic Grant Program. I contributed to both proposals.
 
-NVIDIA generously awarded the University of Wisconsin-Madison the following resources:
+The awards to the University of Wisconsin-Madison are:
 
-1. **20,000 A100 GPU-Hours on Saturn Cloud** (valued at $25,800 USD) for our project **SafetyGPT: Domain-Specific Multi-Modal LLM for Transport Safety and Management**
-2. **Two RTX PRO 6000 Blackwell GPUs** (valued at $18,000 USD) for our project **EdgeTwin: An Edge AI-Enabled Digital Twin for Intelligent Traffic Management**
+1. **SafetyGPT: Domain-Specific Multi-Modal LLM for Transport Safety and Management**: $40,000 in computing resources and unrestricted gift support. The computing resources are 20,000 A100 GPU-hours on Saturn Cloud.
+2. **EdgeTwin: An Edge AI-Enabled Digital Twin Framework for Intelligent Traffic Infrastructure Management and Safety**: $19,998 in hardware and gift support. The hardware is two RTX PRO 6000 Blackwell GPUs.
 
-These resources, with a combined value of **$43,800 USD**, will support our ongoing research on specialized AI models for transportation safety and intelligent traffic management.
+These resources support our ongoing research on AI models for transportation safety and intelligent traffic management.
 
 <div class="row justify-content-center">
   <div class="col-md-6 mt-3">
@@ -60,4 +60,4 @@ These resources, with a combined value of **$43,800 USD**, will support our ongo
   </div>
 </div>
 
-We extend our sincere gratitude to NVIDIA for their generous support and look forward to sharing the research outcomes these grants will help us achieve!
+We thank NVIDIA for the support.

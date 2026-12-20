@@ -13,9 +13,7 @@ I was honored to receive the 2026 **Academic Stewardship & Leadership Award** fr
 
 My sincere thanks to my advisor, Prof. [Sikai (Sky) Chen](https://directory.engr.wisc.edu/cee/Faculty/Chen_Sikai/), for his continuous guidance, trust, and support throughout my Ph.D. journey. I am also grateful to our department chair, Prof. Greg Harrington, whose support made this recognition possible, and to Amanda Thuss and the CEE Graduate Student Council for their thoughtful work behind the scenes.
 
-Most importantly, thank you to every mentee who has trusted me along the way. Your collaboration, curiosity, and growth continually inspire me to become a better mentor and researcher.
-
-Onward, together. ✨
+Most importantly, thank you to the students I have worked with in Sky-Lab. Your collaboration, curiosity, and growth continually inspire me to become a better mentor and researcher.
 
 More details about the inaugural awards, recipients, and achievements recognized by the department are available in the [UW-Madison College of Engineering's full report](https://engineering.wisc.edu/blog/cee-launches-new-graduate-student-awards-to-honor-achievements-and-celebrate-excellence/).
 

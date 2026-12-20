@@ -6,12 +6,14 @@ inline: false
 related_posts: false
 image: 2026/jong-shi-pang-remote-driving-demo.jpg
 image_fit: cover
-excerpt: We demonstrated remote-driving research to National Academy of Engineering member Jong-Shi Pang during his visit to UW–Madison.
+excerpt: We demonstrated remote-driving research to Prof. Jong-Shi Pang during his visit to UW–Madison.
 ---
 
 On October 8, 2026, our team at [Sky-Lab](https://sky-lab-uw.github.io/) demonstrated our remote-driving research to Prof. [**Jong-Shi Pang**](https://ise.usc.edu/directory/faculty/profile/?fname=Jong-shi&lname=Pang) during his visit to UW–Madison. Prof. Pang is a member of the National Academy of Engineering and the Epstein Family Chair and Distinguished Professor of Industrial and Systems Engineering at the University of Southern California.
 
 Prof. Pang used the steering-wheel control station and live video interface to remotely operate our research vehicle. We also introduced the system setup and discussed how remote operation can support research in connected and autonomous transportation.
+
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
 
 <div class="row justify-content-center">
   <div class="col-md-9 mt-3">

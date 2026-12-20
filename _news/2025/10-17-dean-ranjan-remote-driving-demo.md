@@ -13,6 +13,8 @@ On October 17, 2025, our team at [Sky-Lab](https://sky-lab-uw.github.io/) welcom
 
 Using a steering-wheel control station and live video interface, Dean Ranjan remotely operated our research vehicle over the cellular connection. We also presented the system architecture and shared our ongoing research in connected and autonomous transportation. The demonstration represented one of the outcomes of our team's development and integration work over the summer.
 
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
+
 More about the visit is available in [Dean Devesh Ranjan's LinkedIn post](https://www.linkedin.com/posts/devesh-ranjan-63755b8_water-sustainability-resilentinfrastructure-activity-7386161217905721344-U6E8).
 
 <div class="row justify-content-center">

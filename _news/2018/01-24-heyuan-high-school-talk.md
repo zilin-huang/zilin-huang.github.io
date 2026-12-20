@@ -7,6 +7,7 @@ related_posts: false
 image: 2018/heyuan-high-school-talk.webp
 image_fit: cover
 excerpt: I was invited to Heyuan High School in Guangdong to share my experiences with students.
+published: false
 ---
 
 On January 24, 2018, I was honored to be invited to Heyuan High School in Heyuan, Guangdong, to give a talk to the students. 🎤

@@ -13,6 +13,8 @@ We were excited to join the **WisDOT Safer Together Community Event** at Rennebo
 
 At our remote vehicle operation station, visitors explored how a driver can interact with a research vehicle through a steering-wheel control setup and live computer interface. We also displayed our autonomous research vehicle and discussed how connected, automated, and remotely operated technologies can support safer and more accessible transportation.
 
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
+
 More details about the event and its transportation safety partners are available in [WisDOT's official report](https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/082626-safer-together-event.aspx). 🚐
 
 <div class="row justify-content-center">

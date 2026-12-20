@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 👏 I visited Google's Washington, D.C., office.
+title: 📍 I visited Google's Washington, D.C., office.
 date: 2025-01-10 16:00:00-0500
 inline: false
 related_posts: false

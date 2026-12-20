@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 image: 2026/coe-mentor-award-advisor-cee.jpg
 image_fit: cover
-excerpt: I received the College of Engineering Award for Graduate Student Mentorship and Service in recognition of excellence in research leadership.
+excerpt: I received the College of Engineering Award for Graduate Student Mentorship and Service, in the Excellence in Research Leadership category.
 ---
 
 I was honored to receive the **College of Engineering Award for Graduate Student Mentorship and Service: Excellence in Research Leadership**, presented by the Graduate Student Advisory Council. This recognition comes from the students and colleagues I have had the privilege to work alongside, and it means a great deal to me. 💗
@@ -15,9 +15,7 @@ My sincere thanks to my advisor, Prof. [Sikai (Sky) Chen](https://directory.engr
 
 My thanks also extend to my home department, the UW-Madison Department of Civil and Environmental Engineering, including Prof. Greg Harrington, Prof. Daniel Wright, and Amanda Thuss. Their continued support made my Ph.D. journey at the University of Wisconsin-Madison especially meaningful.
 
-To every mentee whose curiosity and growth continue to shape me as a researcher and mentor, thank you.
-
-Onward, together. ✨
+To the students I have worked with in Sky-Lab, whose curiosity and growth continue to shape me as a researcher and mentor, thank you.
 
 More details about the awards, recipients, and their contributions to graduate student mentoring are available in the [UW-Madison College of Engineering's full report](https://engineering.wisc.edu/blog/college-recognizes-graduate-mentoring-excellence/).
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 🚐 We demonstrated our autonomous vehicle research to WFAA leaders.
+title: 🚐 We demonstrated our autonomous vehicle research to the WFAA Board and Alumni Council.
 date: 2026-06-18 16:00:00-0500
 inline: false
 related_posts: false
@@ -11,7 +11,9 @@ excerpt: We demonstrated autonomous vehicle research to members of the Wisconsin
 
 We were delighted to present our work at [Sky-Lab](https://sky-lab-uw.github.io/), together with colleagues from the [CATS Lab](https://catslab.engr.wisc.edu/), to members of the **Wisconsin Foundation and Alumni Association (WFAA) Board of Directors and Alumni Council** at Union South on June 18, 2026.
 
-The session, **“Transportation of the Future: College of Engineering's Autonomous Vehicle Fleet,”** offered guests a hands-on look at how our team is advancing autonomous transportation. We introduced the College of Engineering's autonomous vehicle fleet, shared our research activities and the mission of the [TRAVELS Center](https://engineering.wisc.edu/news/with-uw-madison-leadership-autonomous-vehicles-could-bridge-transportation-gaps-for-people-living-in-rural-areas/), and demonstrated the autonomous shuttle's passenger-request and pick-up process. Guests also had the opportunity to take short rides in the research vehicle and experience the system firsthand.
+The session, **“Transportation of the Future: College of Engineering's Autonomous Vehicle Fleet,”** offered guests a hands-on look at our autonomous vehicle research. We introduced the College of Engineering's autonomous vehicle fleet, shared our research activities and the mission of the [TRAVELS Center](https://engineering.wisc.edu/news/with-uw-madison-leadership-autonomous-vehicles-could-bridge-transportation-gaps-for-people-living-in-rural-areas/), and demonstrated the autonomous shuttle's passenger-request and pick-up process. Guests also had the opportunity to take short rides in the research vehicle and experience the system firsthand.
+
+I assisted the faculty with this demonstration, together with other team members. In Sky-Lab, I led the development of the autonomous driving functions on our research vehicle.
 
 <div class="row justify-content-center">
   <div class="col-md-6 mt-3">
