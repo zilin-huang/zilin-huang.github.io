@@ -280,6 +280,4 @@ h4 + .award-category {
     <span class="award-description">National 2nd Prize (Top 0.03%).</span><br>
     <span class="award-description">The competition selected 262 2nd prizes from more than 120,000 projects in China.</span></li>
   </ul>
-</div> 
-
-<h4>Other Awards &amp; Honors</h4>
+</div>

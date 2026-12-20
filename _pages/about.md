@@ -37,7 +37,7 @@ social: true # includes social icons at the bottom of the page
     <li style="margin-bottom: 0.5em;"><img src="assets/img/icon/Bilibili-icon.png" width="22" height="22" style="vertical-align: middle; margin-right: 8px;"/> <a href="https://space.bilibili.com/285270054">Bilibili</a></li>
     <li style="margin-bottom: 0.5em;"><img src="assets/img/icon/zhihu-icon.png" width="22" height="22" style="vertical-align: middle; margin-right: 8px;"/> <a href="https://www.zhihu.com/people/huang-zi-lin-10">Zhihu</a></li> -->
     <li style="margin-bottom: 0.5em;"><img src="assets/img/icon/dblp-icon.png" width="22" height="22" style="vertical-align: middle; margin-right: 8px;"/> <a href="https://dblp.org/pid/267/6301.html">DBLP</a></li>
-    <li style="margin-bottom: 0.5em;"><img src="assets/img/icon/CV-icon.png" width="22" height="22" style="vertical-align: middle; margin-right: 8px;"/> CV: <a href="https://zilin-huang.github.io">Download Here</a></li>
+    <li style="margin-bottom: 0.5em;"><img src="assets/img/icon/CV-icon.png" width="22" height="22" style="vertical-align: middle; margin-right: 8px;"/> CV: <a href="assets/pdf/Zilin_Huang_CV.pdf" target="_blank">Download Here</a></li>
   </ul>
 </div>
 

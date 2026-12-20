@@ -227,6 +227,18 @@ h5:hover {
     <li>Applied Soft Computing Journal (ASOC)</li>
     <li>IEEE Intelligent Transportation Systems Magazine (ITSM)</li>
     <li>Journal of Advanced Transportation (JAT) <a href="{{ '/assets/services/2024_ATR_Reviewer_Certificate.pdf' | relative_url }}" target="_blank">[Certificate]</a></li>
+    <li>Communications in Transportation Research</li>
+    <li>Travel Behaviour and Society</li>
+    <li>Multimodal Transportation</li>
+    <li>Green Energy and Intelligent Transportation</li>
+    <li>Vehicular Communications</li>
+    <li>IEEE Internet of Things Journal</li>
+    <li>ACM Computing Surveys</li>
+    <li>Information Fusion</li>
+    <li>Artificial Intelligence Review</li>
+    <li>Engineering Applications of Artificial Intelligence</li>
+    <li>Knowledge-Based Systems</li>
+    <li>Neurocomputing</li>
     <li>Neural Computing and Applications (NCAA)</li>
     <li>Sensors</li>
     <li>IEEE Access</li>
@@ -238,9 +250,14 @@ h5:hover {
 <div class="services-container">
   <h5 style="text-align: left;">Conference Review</h5>
   <ul class="services-list academic-services">
-    <li>Transportation Research Board Annual Meeting (TRB)</li>
+    <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+    <li>International Conference on Learning Representations (ICLR)</li>
+    <li>IEEE International Conference on Robotics and Automation (ICRA)</li>
+    <li>IEEE International Conference on Intelligent Transportation Systems (ITSC)</li>
     <li>IEEE Intelligent Vehicles Symposium (IV)</li>
-    <li>IEEE Intelligent Transportation Systems Conference (ITSC)</li>
+    <li>ACM International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI)</li>
+    <li>European Control Conference (ECC)</li>
+    <li>Transportation Research Board (TRB) Annual Meeting</li>
   </ul>
 </div>
 

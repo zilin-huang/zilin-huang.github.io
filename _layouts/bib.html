@@ -4,7 +4,7 @@
 {% assign publication_category = "other" %}
 {% if entry.abbr == "Preprint" or entry.journal contains "arXiv preprint" %}
   {% assign publication_category = "preprint" %}
-{% elsif entry.type == "inproceedings" or entry.journal contains "Conference" or entry.journal contains "Proceedings" or entry.journal contains "Symposium" %}
+{% elsif entry.type == "inproceedings" or entry.journal contains "Conference" or entry.journal contains "Proceedings" or entry.journal contains "Symposium" or entry.journal contains "Findings of the Association for Computational Linguistics" %}
   {% assign publication_category = "conference" %}
 {% elsif entry.type == "article" %}
   {% unless entry.journal contains "Final Report" %}
