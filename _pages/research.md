@@ -734,22 +734,13 @@ h5:hover {
       To evaluate designed end-to-end (E2E) driving policies in the real world, my colleagues and I at Sky-Lab deploy them on our lab-developed autonomous van for systematic testing and iterative refinement. Real-time streams from the multimodal perception suite (LiDAR, cameras, radar) feed the E2E policy, which outputs steering, throttle, and brake commands at ~20 Hz for closed-loop control. Through testing on public roads and our campus testbed, we continuously log performance and edge cases to inform model improvements.
     </p>
     <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px;">
-      <div style="flex: 1; min-width: 300px;">
+      <div style="flex: 1; min-width: 300px; max-width: 770px; margin: 0 auto;">
         <video width="100%" controls>
           <source src="../assets/research/E2E/end-to-end-2.mp4" type="video/mp4">
           Your browser does not support the video tag.
         </video>
         <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
           End-to-end autonomous driving in urban and rural environments (McKee Road, Madison).
-        </p>
-      </div>
-      <div style="flex: 1; min-width: 300px;">
-        <video width="100%" controls>
-          <source src="../assets/research/E2E/end-to-end-1.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
-          Live demo at the 2025 AAA Safe Mobility Conference, Madison, WI.
         </p>
       </div>
     </div>
